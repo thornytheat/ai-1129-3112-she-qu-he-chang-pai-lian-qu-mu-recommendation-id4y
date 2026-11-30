@@ -3,6 +3,7 @@ from .contracts import ScoreCandidate, RecallResult
 from .matching import lexical, signal
 
 WEIGHTS={'text': 5, 'domain': 4}
+LEGACY_WEIGHTS={'text': 5, 'domain': 4, 'legacy': 18}
 CONSTANT=10
 
 
@@ -29,14 +30,21 @@ def fuse(sources, weights=None, constant=CONSTANT):
     return final,reasons,votes
 
 
-def retrieve(ticket,snapshot):
+def retrieve(ticket,snapshot,legacy_ids=()):
     catalog=tuple(line.business_row() for line in snapshot.rows)
+    visible={asset['id'] for asset in catalog}
+    legacy=tuple(dict.fromkeys(legacy_ids))
+    outside=[key for key in legacy if key not in visible]
+    if outside:
+        raise ValueError(f'旧名认领袖出快照外: {outside}')
     match_log={}
     details={}
     for asset in catalog:
         match_log[asset['id']],details[asset['id']]=signal(asset,ticket.ensemble_profile,catalog)
     rankings={'domain':match_log,'text':lexical(ticket,snapshot.rows)}
-    weighted,positions,channels=fuse(rankings)
+    if legacy:
+        rankings['legacy']={key:1.0 for key in legacy}
+    weighted,positions,channels=fuse(rankings,LEGACY_WEIGHTS if legacy else None)
     values=[]
     for key,weight in sorted(weighted.items(),key=lambda cell:(-cell[1],cell[0])):
         found=positions[key]

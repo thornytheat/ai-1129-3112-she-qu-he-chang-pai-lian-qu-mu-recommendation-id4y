@@ -7,6 +7,7 @@ FORM='排练曲目单'
 SCENARIO='音域覆盖、谱面角色完备、排练分钟与曲风平衡'
 SAMPLE_DATA=Path(__file__).resolve().parents[2]/'sample_data'
 CATALOG_FILE=SAMPLE_DATA/'合唱团谱面登记台账.json'
+ALIAS_FILE=SAMPLE_DATA/'旧谱名登记表.json'
 CASE_FILE=SAMPLE_DATA/'reference_requests.json'
 WORKBENCH=Path(__file__).resolve().parents[2]/'workbench'
 
@@ -24,6 +25,13 @@ def source_records(path=None):
     rows=read_json(path or CATALOG_FILE)
     if not isinstance(rows,list):
         raise ValueError('业务台账应为 JSON 列表')
+    return rows
+
+
+def alias_records(path=None):
+    rows=read_json(path or ALIAS_FILE)
+    if not isinstance(rows,list):
+        raise ValueError('旧谱名登记应为 JSON 列表')
     return rows
 
 

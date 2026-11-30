@@ -43,6 +43,43 @@ function resultList(rows, rejected) {
   return rows.map(row=>`<button class="entry" data-id="${text(row.id)}" aria-pressed="false"><span><strong>${text(row.title)}</strong><small>${text(row.id)} · ${text(row.group)}</small></span><b>${rejected ? text(row.reasons[0]) : String(row.rank).padStart(2,'0')}</b></button>`).join('');
 }
 
+function renderLegacy(data) {
+  const view = data.legacy_titles;
+  if (!view || !view.mentions.length) {
+    byId('legacy-mentions').innerHTML = '<p class="empty">本张曲目单没有摘录到登记在案的旧谱名。</p>';
+    return;
+  }
+  byId('legacy-mentions').innerHTML = view.mentions.map(mention => {
+    const source = mention.provenance ? ` · 出处 ${text(mention.provenance)}` : '';
+    const picked = mention.score_id ? ` → <strong>${text(mention.score_id)}</strong>` : '';
+    const choices = (mention.candidate_ids || []).filter(id => id !== mention.score_id);
+    const buttons = mention.status === '旧名撞名'
+      ? `<div class="legacy-actions">${choices.map(id => `<button type="button" class="confirm" data-alias="${text(mention.alias)}" data-provenance="${text(mention.provenance ?? '')}" data-score="${text(id)}">确认 ${text(id)}</button>`).join('')}</div>`
+      : '';
+    return `<article class="legacy-card ${mention.status === '旧名撞名' ? 'warn' : ''}">
+      <header><strong>${text(mention.alias)}</strong>${source}${picked}</header>
+      <small>${text(mention.status)}</small>${buttons}
+    </article>`;
+  }).join('');
+}
+
+async function confirmLegacy(event) {
+  const button = event.target.closest('button.confirm');
+  if (!button || !response) return;
+  const provenance = button.dataset.provenance || null;
+  const payload = {request: inputRequest(), alias: button.dataset.alias,
+                   provenance, score_id: button.dataset.score};
+  byId('status').textContent = '正在登记指挥确认…';
+  try {
+    const answer = await json('/api/v1/legacy_titles/confirm',
+      {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    byId('status').textContent = `已确认 ${answer.score_id}，正在重排…`;
+    await run();
+  } catch (error) {
+    byId('status').textContent = error.message;
+  }
+}
+
 function render(data) {
   response = data;
   const counts = data.audit.counts;
@@ -50,6 +87,7 @@ function render(data) {
   byId('results').innerHTML = resultList(data.results,false) || '<p class="empty">没有通过当前条件的候选。</p>';
   byId('rejections').innerHTML = resultList(data.rejections,true) || '<p class="empty">本次没有驳回记录。</p>';
   byId('timeline').innerHTML = visualization(data.results,baseline.criteria);
+  renderLegacy(data);
   selected = data.results[0]?.id || data.rejections[0]?.id;
   renderEvidence();
   byId('status').textContent = `复核完成 · ${data.audit.status}`;
@@ -102,6 +140,7 @@ async function start() {
     byId('case').innerHTML=records.map(row=>`<option value="${text(row.key)}">${text(row.label)}</option>`).join('');
     byId('case').addEventListener('change',swap);
     byId('form').addEventListener('submit',event=>{event.preventDefault(); run();});
+    byId('legacy-mentions').addEventListener('click',confirmLegacy);
     byId('download').addEventListener('click',exportReceipt);
     document.addEventListener('click',event=>{
       const button=event.target.closest('[data-id]');

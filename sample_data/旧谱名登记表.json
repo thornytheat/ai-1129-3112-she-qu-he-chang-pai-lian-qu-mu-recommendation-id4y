@@ -1,0 +1,90 @@
+[
+  {
+    "alias_id": "A-1",
+    "revision": 1,
+    "published_at": "2026-11-18T09:00:00+08:00",
+    "effective_from": "2026-11-18T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "河岸旧调",
+    "provenance": "冬日手稿",
+    "score_id": "H-3"
+  },
+  {
+    "alias_id": "A-2",
+    "revision": 1,
+    "published_at": "2026-11-18T09:00:00+08:00",
+    "effective_from": "2026-11-18T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "河岸旧调",
+    "provenance": "北山工坊",
+    "score_id": "H-18"
+  },
+  {
+    "alias_id": "A-3",
+    "revision": 1,
+    "published_at": "2026-11-18T09:00:00+08:00",
+    "effective_from": "2026-11-18T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "灯盏小调",
+    "provenance": "冬日手稿",
+    "score_id": "H-16"
+  },
+  {
+    "alias_id": "A-4",
+    "revision": 1,
+    "published_at": "2026-11-18T09:00:00+08:00",
+    "effective_from": "2026-11-18T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "练声短句",
+    "provenance": "社区编曲",
+    "score_id": "H-31"
+  },
+  {
+    "alias_id": "A-4",
+    "revision": 2,
+    "published_at": "2026-11-25T10:00:00+08:00",
+    "effective_from": "2026-11-25T10:00:00+08:00",
+    "effective_to": null,
+    "status": "withdrawn",
+    "alias": "练声短句",
+    "provenance": "社区编曲",
+    "score_id": "H-31"
+  },
+  {
+    "alias_id": "A-5",
+    "revision": 1,
+    "published_at": "2026-11-30T09:00:00+08:00",
+    "effective_from": "2026-11-30T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "船工老号子",
+    "provenance": "北山工坊",
+    "score_id": "H-21"
+  },
+  {
+    "alias_id": "A-6",
+    "revision": 1,
+    "published_at": "2026-11-10T09:00:00+08:00",
+    "effective_from": "2026-11-10T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "alias": "午前旧名",
+    "provenance": "社区编曲",
+    "score_id": "H-31"
+  },
+  {
+    "alias_id": "A-7",
+    "revision": 1,
+    "published_at": "2026-11-18T09:00:00+08:00",
+    "effective_from": "2026-11-18T09:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "alias": "曙光旧名",
+    "provenance": "社区编曲",
+    "score_id": "H-10"
+  }
+]

@@ -6,7 +6,7 @@ from .contracts import RepertoireFunnel
 from .metrics import aggregate,judgments,measure
 
 
-def trace(form,ledger,matches,decisions,listings):
+def trace(form,ledger,titles,matches,decisions,listings):
     accepted={rehearsal_pick.key for rehearsal_pick in decisions.admitted}
     refused={rehearsal_pick.key for rehearsal_pick in decisions.rejected}
     returned=[listing.key for listing in listings.ordered]
@@ -26,13 +26,18 @@ def trace(form,ledger,matches,decisions,listings):
     for result in decisions.rejected:
         causes[result.reasons[0]]+=1
     source=json.dumps(form.ensemble_profile,sort_keys=True,ensure_ascii=False)
+    resolved=list(titles.resolved_ids)
     record=sha256()
-    for value in (ledger.stamp,form.as_of.isoformat(),form.text,source,str(form.top_k),json.dumps(returned)):
+    for value in (ledger.stamp,titles.register.stamp,form.as_of.isoformat(),form.text,source,
+                  str(form.top_k),json.dumps(returned),json.dumps(resolved)):
         raw=value.encode('utf-8')
         record.update(len(raw).to_bytes(4,'big'))
         record.update(raw)
-    return {'rehearsal_list_id':record.hexdigest()[:16],'status':fan.status,'counts':groups,'first_causes':dict(causes),
-            'not_recalled':fan.available-fan.recalled,'not_shown':len(held),'selection_order':returned,'snapshot_stamp':ledger.stamp}
+    return {'rehearsal_list_id':record.hexdigest()[:16],'status':fan.status,'counts':groups,
+            'first_causes':dict(causes),'legacy_resolved':len(resolved),
+            'legacy_mentions':len(titles.mentions),
+            'not_recalled':fan.available-fan.recalled,'not_shown':len(held),
+            'selection_order':returned,'snapshot_stamp':ledger.stamp}
 
 
 def evaluate_results(observed,samples,cutoff):
