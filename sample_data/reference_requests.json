@@ -1,0 +1,79 @@
+[
+  {
+    "key": "primary",
+    "label": "冬季社区音乐会",
+    "judgments": {
+      "H-3": 3,
+      "H-7": 2,
+      "H-10": 1
+    },
+    "request": {
+      "text": "民谣 冬日 合唱",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "style": [
+          "民谣",
+          "冬日"
+        ],
+        "voices": [
+          "S",
+          "A",
+          "T",
+          "B"
+        ],
+        "low": 52,
+        "high": 78,
+        "budget": 42,
+        "license": "公开"
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "新成员小排",
+    "judgments": {
+      "H-10": 3
+    },
+    "request": {
+      "text": "民谣 无伴奏",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "style": [
+          "民谣"
+        ],
+        "voices": [
+          "S",
+          "A"
+        ],
+        "low": 57,
+        "high": 76,
+        "budget": 24,
+        "license": "团内"
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "短时排练无可用谱",
+    "judgments": {},
+    "request": {
+      "text": "多声部 冬日",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "style": [
+          "冬日"
+        ],
+        "voices": [
+          "S"
+        ],
+        "low": 58,
+        "high": 66,
+        "budget": 8,
+        "license": "公开"
+      }
+    }
+  }
+]

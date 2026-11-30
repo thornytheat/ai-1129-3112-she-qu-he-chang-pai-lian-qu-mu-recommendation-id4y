@@ -1,0 +1,393 @@
+[
+  {
+    "id": "H-3",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-7",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "山间慢歌",
+    "index_text": "民谣 冬日 合唱",
+    "group": "合唱联社",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 52,
+      "ceiling": 78,
+      "minutes": 38,
+      "license": "公开",
+      "unison": 0.32,
+      "language": "中英双语"
+    }
+  },
+  {
+    "id": "H-10",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "曙光前的路",
+    "index_text": "民谣 无伴奏 河岸",
+    "group": "社区编曲",
+    "facts": {
+      "genre": [
+        "民谣"
+      ],
+      "parts": [
+        "S",
+        "A"
+      ],
+      "floor": 58,
+      "ceiling": 74,
+      "minutes": 17,
+      "license": "公开",
+      "unison": 0.44,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-11",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "风雪来信",
+    "index_text": "民谣 冬日",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 49,
+      "ceiling": 81,
+      "minutes": 24,
+      "license": "公开",
+      "unison": 0.48,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-16",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "岸边灯盏",
+    "index_text": "民谣 冬日 合唱",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 76,
+      "minutes": 35,
+      "license": "团内",
+      "unison": 0.3,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-18",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "北山四部回声",
+    "index_text": "民谣 冬日 多声部",
+    "group": "北山工坊",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 58,
+      "license": "公开",
+      "unison": 0.05,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-21",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "沙洲船曲",
+    "index_text": "民谣 无伴奏 船歌",
+    "group": "北山工坊",
+    "facts": {
+      "genre": [
+        "民谣"
+      ],
+      "parts": [
+        "S",
+        "T"
+      ],
+      "floor": 57,
+      "ceiling": 75,
+      "minutes": 21,
+      "license": "公开",
+      "unison": 0.22,
+      "language": "方言"
+    }
+  },
+  {
+    "id": "H-31",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "午前练声曲",
+    "index_text": "无伴奏 练声",
+    "group": "社区编曲",
+    "facts": {
+      "genre": [
+        "练声"
+      ],
+      "parts": [
+        "S",
+        "A"
+      ],
+      "floor": 60,
+      "ceiling": 71,
+      "minutes": 8,
+      "license": "公开",
+      "unison": 0.94,
+      "language": "中性音节"
+    }
+  },
+  {
+    "id": "H-3",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南 · 午后修订",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "H-3-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": null,
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-3-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-3-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南 · 冲突回执",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-3",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "雪线以南",
+    "index_text": "民谣 冬日 合唱 河岸",
+    "group": "冬日手稿",
+    "facts": {
+      "genre": [
+        "民谣",
+        "冬日"
+      ],
+      "parts": [
+        "S",
+        "A",
+        "T",
+        "B"
+      ],
+      "floor": 53,
+      "ceiling": 77,
+      "minutes": 32,
+      "license": "公开",
+      "unison": 0.2,
+      "language": "中文"
+    }
+  },
+  {
+    "id": "H-31",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "午前练声曲 · 初次登记",
+    "index_text": "无伴奏 练声",
+    "group": "社区编曲",
+    "facts": {
+      "genre": [
+        "练声"
+      ],
+      "parts": [
+        "S",
+        "A"
+      ],
+      "floor": 60,
+      "ceiling": 71,
+      "minutes": 8,
+      "license": "公开",
+      "unison": 0.94,
+      "language": "中性音节"
+    }
+  }
+]
